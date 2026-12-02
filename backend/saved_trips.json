@@ -158,5 +158,692 @@
       ],
       "destination_image": "https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg"
     }
+  },
+  {
+    "user_email": "aadi@gmail.com",
+    "trip": {
+      "destination": "Mumbai",
+      "itinerary": [
+        {
+          "day": 1,
+          "morning": "Visit Siddhivinayak Temple",
+          "afternoon": "Explore Phoenix Mall",
+          "night": "Dinner with skyline views",
+          "restaurant": "Aer Rooftop",
+          "travel_time": "35 mins",
+          "weather": "Cloudy"
+        },
+        {
+          "day": 2,
+          "morning": "Visit Gateway of India and Taj Hotel",
+          "afternoon": "Explore Colaba Causeway shopping",
+          "night": "Marine Drive night walk",
+          "restaurant": "Leopold Cafe",
+          "travel_time": "25 mins",
+          "weather": "Humid"
+        },
+        {
+          "day": 3,
+          "morning": "Street food tour at Juhu Beach",
+          "afternoon": "Explore Bandra cafes and streets",
+          "night": "Mumbai nightlife experience",
+          "restaurant": "Bastian Mumbai",
+          "travel_time": "40 mins",
+          "weather": "Warm"
+        },
+        {
+          "day": 4,
+          "morning": "Visit Gateway of India and Taj Hotel",
+          "afternoon": "Explore Colaba Causeway shopping",
+          "night": "Marine Drive night walk",
+          "restaurant": "Leopold Cafe",
+          "travel_time": "25 mins",
+          "weather": "Humid"
+        },
+        {
+          "day": 5,
+          "morning": "Visit Gateway of India and Taj Hotel",
+          "afternoon": "Explore Colaba Causeway shopping",
+          "night": "Marine Drive night walk",
+          "restaurant": "Leopold Cafe",
+          "travel_time": "25 mins",
+          "weather": "Humid"
+        },
+        {
+          "day": 6,
+          "morning": "Visit Gateway of India and Taj Hotel",
+          "afternoon": "Explore Colaba Causeway shopping",
+          "night": "Marine Drive night walk",
+          "restaurant": "Leopold Cafe",
+          "travel_time": "25 mins",
+          "weather": "Humid"
+        },
+        {
+          "day": 7,
+          "morning": "Visit Siddhivinayak Temple",
+          "afternoon": "Explore Phoenix Mall",
+          "night": "Dinner with skyline views",
+          "restaurant": "Aer Rooftop",
+          "travel_time": "35 mins",
+          "weather": "Cloudy"
+        }
+      ],
+      "budget": {
+        "travel": 12000,
+        "hotel": 9000,
+        "food": 6000,
+        "misc": 3000
+      },
+      "hotels": [
+        {
+          "id": 21,
+          "name": "Skyline Grand Mumbai",
+          "location": "Mumbai",
+          "latitude": 19.076,
+          "longitude": 72.8777,
+          "price": 2975,
+          "rating": 4.1,
+          "type": "Standard",
+          "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+          "amenities": [
+            "Free WiFi",
+            "Parking",
+            "Restaurant",
+            "Breakfast"
+          ],
+          "description": "Elegant hotel with spacious rooms and scenic views.",
+          "reviews": "3.1k",
+          "distance": "1 km from city center",
+          "checkIn": "2:00 PM",
+          "nearby": [
+            "Tourist Attraction",
+            "City Center",
+            "Shopping District"
+          ],
+          "vibeTags": [
+            "Comfort",
+            "Recommended Stay",
+            "Popular Choice"
+          ],
+          "aiReason": "Recommended stay for your travel preferences.",
+          "coordinates": {
+            "lat": 50.836399,
+            "lng": 129.337063
+          }
+        },
+        {
+          "id": 22,
+          "name": "The Metropolitan Residency",
+          "location": "Mumbai",
+          "latitude": 19.09,
+          "longitude": 72.865,
+          "price": 3693,
+          "rating": 4.5,
+          "type": "Standard",
+          "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "amenities": [
+            "Parking",
+            "Restaurant",
+            "Free WiFi",
+            "Breakfast"
+          ],
+          "description": "Affordable stay located near major tourist attractions.",
+          "reviews": "1.2k",
+          "distance": "1 km from city center",
+          "checkIn": "1:00 PM",
+          "nearby": [
+            "Tourist Attraction",
+            "City Center",
+            "Shopping District"
+          ],
+          "vibeTags": [
+            "Popular Choice",
+            "Comfort",
+            "Recommended Stay"
+          ],
+          "aiReason": "Recommended stay for your travel preferences.",
+          "coordinates": {
+            "lat": -56.896155,
+            "lng": 85.835269
+          }
+        },
+        {
+          "id": 23,
+          "name": "Harbor Crown Hotel",
+          "location": "Mumbai",
+          "latitude": 18.94,
+          "longitude": 72.835,
+          "price": 4171,
+          "rating": 4.1,
+          "type": "Standard",
+          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+          "amenities": [
+            "Parking",
+            "Breakfast",
+            "Free WiFi",
+            "Restaurant"
+          ],
+          "description": "Elegant hotel with spacious rooms and scenic views.",
+          "reviews": "2.4k",
+          "distance": "1 km from city center",
+          "checkIn": "2:00 PM",
+          "nearby": [
+            "Shopping District",
+            "Tourist Attraction",
+            "City Center"
+          ],
+          "vibeTags": [
+            "Popular Choice",
+            "Recommended Stay",
+            "Comfort"
+          ],
+          "aiReason": "Recommended stay for your travel preferences.",
+          "coordinates": {
+            "lat": -21.456921,
+            "lng": 54.612958
+          }
+        },
+        {
+          "id": 24,
+          "name": "Marine Drive Suites",
+          "location": "Mumbai",
+          "latitude": 19.1136,
+          "longitude": 72.8697,
+          "price": 1486,
+          "rating": 4,
+          "type": "Budget",
+          "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "amenities": [
+            "Parking",
+            "Free WiFi",
+            "Breakfast",
+            "Restaurant"
+          ],
+          "description": "Luxury property offering exceptional hospitality and experiences.",
+          "reviews": "3.1k",
+          "distance": "1 km from city center",
+          "checkIn": "12:00 PM",
+          "nearby": [
+            "City Center",
+            "Shopping District",
+            "Tourist Attraction"
+          ],
+          "vibeTags": [
+            "Recommended Stay",
+            "Comfort",
+            "Popular Choice"
+          ],
+          "aiReason": "Recommended stay for your travel preferences.",
+          "coordinates": {
+            "lat": -37.001875,
+            "lng": -44.035511
+          }
+        },
+        {
+          "id": 25,
+          "name": "The Bombay Royale",
+          "location": "Mumbai",
+          "latitude": 18.922,
+          "longitude": 72.8347,
+          "price": 4899,
+          "rating": 4.8,
+          "type": "Luxury",
+          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+          "amenities": [
+            "Parking",
+            "Free WiFi",
+            "Restaurant",
+            "Breakfast"
+          ],
+          "description": "Affordable stay located near major tourist attractions.",
+          "reviews": "3.1k",
+          "distance": "1 km from city center",
+          "checkIn": "2:00 PM",
+          "nearby": [
+            "Shopping District",
+            "Tourist Attraction",
+            "City Center"
+          ],
+          "vibeTags": [
+            "Comfort",
+            "Recommended Stay",
+            "Popular Choice"
+          ],
+          "aiReason": "Recommended stay for your travel preferences.",
+          "coordinates": {
+            "lat": -41.443239,
+            "lng": -178.049752
+          }
+        }
+      ],
+      "destination_image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f",
+      "agent_logs": [
+        "Budget Agent analyzed budget allocation",
+        "Hotel Agent evaluated matching hotels",
+        "Itinerary Agent generated day-wise journey"
+      ]
+    }
+  },
+  {
+    "user_email": "shreya@gmail.com",
+    "trip": {
+      "destination": "Paris",
+      "itinerary": [
+        {
+          "day": 1,
+          "morning": "Visit Eiffel Tower and Seine River",
+          "afternoon": "Explore Louvre Museum",
+          "night": "Dinner near Champs-\u00c9lys\u00e9es",
+          "restaurant": "Le Jules Verne",
+          "travel_time": "30 mins",
+          "weather": "Cool"
+        },
+        {
+          "day": 2,
+          "morning": "Walk through Montmartre streets",
+          "afternoon": "Shopping at Galeries Lafayette",
+          "night": "Paris night cruise experience",
+          "restaurant": "Caf\u00e9 de Flore",
+          "travel_time": "25 mins",
+          "weather": "Pleasant"
+        },
+        {
+          "day": 3,
+          "morning": "Visit Notre-Dame Cathedral",
+          "afternoon": "Relax at Luxembourg Gardens",
+          "night": "French cuisine tasting dinner",
+          "restaurant": "Le Relais de l\u2019Entrec\u00f4te",
+          "travel_time": "20 mins",
+          "weather": "Sunny"
+        },
+        {
+          "day": 4,
+          "morning": "Visit Notre-Dame Cathedral",
+          "afternoon": "Relax at Luxembourg Gardens",
+          "night": "French cuisine tasting dinner",
+          "restaurant": "Le Relais de l\u2019Entrec\u00f4te",
+          "travel_time": "20 mins",
+          "weather": "Sunny"
+        },
+        {
+          "day": 5,
+          "morning": "Visit Notre-Dame Cathedral",
+          "afternoon": "Relax at Luxembourg Gardens",
+          "night": "French cuisine tasting dinner",
+          "restaurant": "Le Relais de l\u2019Entrec\u00f4te",
+          "travel_time": "20 mins",
+          "weather": "Sunny"
+        },
+        {
+          "day": 6,
+          "morning": "Walk through Montmartre streets",
+          "afternoon": "Shopping at Galeries Lafayette",
+          "night": "Paris night cruise experience",
+          "restaurant": "Caf\u00e9 de Flore",
+          "travel_time": "25 mins",
+          "weather": "Pleasant"
+        },
+        {
+          "day": 7,
+          "morning": "Visit Eiffel Tower and Seine River",
+          "afternoon": "Explore Louvre Museum",
+          "night": "Dinner near Champs-\u00c9lys\u00e9es",
+          "restaurant": "Le Jules Verne",
+          "travel_time": "30 mins",
+          "weather": "Cool"
+        }
+      ],
+      "budget": {
+        "travel": 400000,
+        "hotel": 300000,
+        "food": 200000,
+        "misc": 100000
+      },
+      "hotels": [
+        {
+          "id": 106,
+          "name": "Parisian Crown Suites",
+          "location": "Paris",
+          "latitude": 48.8584,
+          "longitude": 2.2945,
+          "price": 9200,
+          "rating": 4.8,
+          "type": "Luxury",
+          "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+          "amenities": [
+            "Restaurant",
+            "Breakfast",
+            "Free WiFi",
+            "Parking"
+          ],
+          "description": "Luxury Paris hotel near Eiffel Tower.",
+          "reviews": "1.2k",
+          "distance": "1 km from city center",
+          "checkIn": "12:00 PM",
+          "nearby": [
+            "City Center",
+            "Shopping District",
+            "Tourist Attraction"
+          ],
+          "vibeTags": [
+            "Popular Choice",
+            "Recommended Stay",
+            "Comfort"
+          ],
+          "aiReason": "Recommended stay for your travel preferences.",
+          "coordinates": {
+            "lat": 15.938699,
+            "lng": 56.133034
+          }
+        },
+        {
+          "id": 107,
+          "name": "Maison Lumi\u00e8re",
+          "location": "Paris",
+          "latitude": 48.853,
+          "longitude": 2.3499,
+          "price": 6100,
+          "rating": 4.5,
+          "type": "Standard",
+          "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+          "amenities": [
+            "Breakfast",
+            "Parking",
+            "Restaurant",
+            "Free WiFi"
+          ],
+          "description": "Elegant hotel near Seine River and museums.",
+          "reviews": "1.2k",
+          "distance": "1 km from city center",
+          "checkIn": "1:00 PM",
+          "nearby": [
+            "City Center",
+            "Shopping District",
+            "Tourist Attraction"
+          ],
+          "vibeTags": [
+            "Comfort",
+            "Recommended Stay",
+            "Popular Choice"
+          ],
+          "aiReason": "Recommended stay for your travel preferences.",
+          "coordinates": {
+            "lat": -39.457581,
+            "lng": -15.205758
+          }
+        }
+      ],
+      "destination_image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "agent_logs": [
+        "Budget Agent analyzed budget allocation",
+        "Hotel Agent evaluated matching hotels",
+        "Itinerary Agent generated day-wise journey"
+      ]
+    }
+  },
+  {
+    "user_email": "shreya@gmail.com",
+    "trip": {
+      "destination": "Goa",
+      "itinerary": [
+        {
+          "day": 1,
+          "morning": "Shopping at Anjuna Flea Market",
+          "afternoon": "Cafe hopping and beach photography",
+          "night": "Seafood dinner with live music",
+          "restaurant": "Curlies Beach Shack",
+          "travel_time": "25 mins",
+          "weather": "Cloudy"
+        },
+        {
+          "day": 2,
+          "morning": "Visit Fort Aguada and explore the lighthouse",
+          "afternoon": "Relax at Candolim Beach",
+          "night": "Dinner cruise on Mandovi River",
+          "restaurant": "Fisherman\u2019s Wharf",
+          "travel_time": "35 mins",
+          "weather": "Pleasant"
+        },
+        {
+          "day": 3,
+          "morning": "Enjoy breakfast at a beach cafe near Baga Beach",
+          "afternoon": "Relax at Baga Beach and enjoy water sports",
+          "night": "Experience Goa nightlife at Tito\u2019s Lane",
+          "restaurant": "Britto\u2019s Goa",
+          "travel_time": "20 mins",
+          "weather": "Sunny"
+        },
+        {
+          "day": 4,
+          "morning": "Visit Old Goa churches",
+          "afternoon": "Explore Panjim streets and cafes",
+          "night": "Beachside dinner and live music",
+          "restaurant": "Thalassa Goa",
+          "travel_time": "30 mins",
+          "weather": "Warm"
+        },
+        {
+          "day": 5,
+          "morning": "Enjoy breakfast at a beach cafe near Baga Beach",
+          "afternoon": "Relax at Baga Beach and enjoy water sports",
+          "night": "Experience Goa nightlife at Tito\u2019s Lane",
+          "restaurant": "Britto\u2019s Goa",
+          "travel_time": "20 mins",
+          "weather": "Sunny"
+        },
+        {
+          "day": 6,
+          "morning": "Visit Fort Aguada and explore the lighthouse",
+          "afternoon": "Relax at Candolim Beach",
+          "night": "Dinner cruise on Mandovi River",
+          "restaurant": "Fisherman\u2019s Wharf",
+          "travel_time": "35 mins",
+          "weather": "Pleasant"
+        },
+        {
+          "day": 7,
+          "morning": "Enjoy breakfast at a beach cafe near Baga Beach",
+          "afternoon": "Relax at Baga Beach and enjoy water sports",
+          "night": "Experience Goa nightlife at Tito\u2019s Lane",
+          "restaurant": "Britto\u2019s Goa",
+          "travel_time": "20 mins",
+          "weather": "Sunny"
+        }
+      ],
+      "budget": {
+        "travel": 12000,
+        "hotel": 9000,
+        "food": 6000,
+        "misc": 3000
+      },
+      "hotels": [
+        {
+          "id": 1,
+          "name": "Sunset Palm Retreat",
+          "location": "Goa",
+          "latitude": 15.2993,
+          "longitude": 74.124,
+          "price": 5543,
+          "rating": 4.8,
+          "type": "Luxury",
+          "image": "https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8",
+          "amenities": [
+            "Breakfast",
+            "Spa",
+            "Pool",
+            "Free WiFi"
+          ],
+          "description": "Elegant hotel with spacious rooms and scenic views.",
+          "reviews": "2.4k",
+          "distance": "500m from beach",
+          "checkIn": "12:00 PM",
+          "nearby": [
+            "Anjuna Market",
+            "Baga Beach",
+            "Calangute Beach"
+          ],
+          "vibeTags": [
+            "Beachfront",
+            "Luxury Escape",
+            "Sunset Views"
+          ],
+          "aiReason": "Recommended for premium coastal stays with ocean views.",
+          "coordinates": {
+            "lat": 70.376045,
+            "lng": -118.360448
+          }
+        },
+        {
+          "id": 2,
+          "name": "Coconut Lagoon Resort",
+          "location": "Goa",
+          "latitude": 15.31,
+          "longitude": 74.0855,
+          "price": 2126,
+          "rating": 3.8,
+          "type": "Budget",
+          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+          "amenities": [
+            "Spa",
+            "Breakfast",
+            "Beach Access",
+            "Pool"
+          ],
+          "description": "Elegant hotel with spacious rooms and scenic views.",
+          "reviews": "4.8k",
+          "distance": "2 km from city center",
+          "checkIn": "2:00 PM",
+          "nearby": [
+            "Fort Aguada",
+            "Baga Beach",
+            "Anjuna Market"
+          ],
+          "vibeTags": [
+            "Beachfront",
+            "Nightlife",
+            "Sunset Views"
+          ],
+          "aiReason": "Perfect for beach lovers and nightlife experiences.",
+          "coordinates": {
+            "lat": -44.485126,
+            "lng": 136.587693
+          }
+        },
+        {
+          "id": 3,
+          "name": "Casa Del Mar Goa",
+          "location": "Goa",
+          "latitude": 15.27,
+          "longitude": 73.958,
+          "price": 8930,
+          "rating": 4.7,
+          "type": "Luxury",
+          "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "amenities": [
+            "Fine Dining",
+            "Spa",
+            "Beach Access",
+            "Ocean View"
+          ],
+          "description": "Elegant hotel with spacious rooms and scenic views.",
+          "reviews": "2.4k",
+          "distance": "2 km from city center",
+          "checkIn": "1:00 PM",
+          "nearby": [
+            "Anjuna Market",
+            "Baga Beach",
+            "Calangute Beach"
+          ],
+          "vibeTags": [
+            "Luxury Escape",
+            "Beachfront",
+            "Sunset Views"
+          ],
+          "aiReason": "Recommended for premium coastal stays with ocean views.",
+          "coordinates": {
+            "lat": -77.300556,
+            "lng": 127.444631
+          }
+        },
+        {
+          "id": 4,
+          "name": "Velvet Coast Suites",
+          "location": "Goa",
+          "latitude": 15.2818,
+          "longitude": 73.9671,
+          "price": 6531,
+          "rating": 4.5,
+          "type": "Luxury",
+          "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+          "amenities": [
+            "Spa",
+            "Pool",
+            "Ocean View",
+            "Beach Access"
+          ],
+          "description": "Elegant hotel with spacious rooms and scenic views.",
+          "reviews": "1.2k",
+          "distance": "2 km from city center",
+          "checkIn": "2:00 PM",
+          "nearby": [
+            "Anjuna Market",
+            "Calangute Beach",
+            "Baga Beach"
+          ],
+          "vibeTags": [
+            "Nightlife",
+            "Beachfront",
+            "Luxury Escape"
+          ],
+          "aiReason": "Perfect for beach lovers and nightlife experiences.",
+          "coordinates": {
+            "lat": -26.280017,
+            "lng": -158.982187
+          }
+        },
+        {
+          "id": 5,
+          "name": "Azure Bay Resort",
+          "location": "Goa",
+          "latitude": 15.5004,
+          "longitude": 73.8278,
+          "price": 4495,
+          "rating": 4.4,
+          "type": "Standard",
+          "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+          "amenities": [
+            "Free WiFi",
+            "Spa",
+            "Pool",
+            "Breakfast"
+          ],
+          "description": "Affordable stay located near major tourist attractions.",
+          "reviews": "4.8k",
+          "distance": "1.2 km from Baga Beach",
+          "checkIn": "12:00 PM",
+          "nearby": [
+            "Anjuna Market",
+            "Calangute Beach",
+            "Fort Aguada"
+          ],
+          "vibeTags": [
+            "Beachfront",
+            "Sunset Views",
+            "Luxury Escape"
+          ],
+          "aiReason": "Ideal for relaxing beach vacations within your budget.",
+          "coordinates": {
+            "lat": -32.772271,
+            "lng": 160.00166
+          }
+        }
+      ],
+      "destination_image": "https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg",
+      "agent_logs": [
+        "Budget Agent analyzed budget allocation",
+        "Hotel Agent evaluated matching hotels",
+        "Itinerary Agent generated day-wise journey"
+      ]
+    }
   }
 ]

@@ -426,8 +426,8 @@ export default function Contact() {
               {!isMobile && (
                 <div style={{ display: "flex", gap: 10, marginTop: 32, flexWrap: "wrap" }}>
                   {[
-                    { icon: "📧", label: "support@GoVibe.com", color: "#00d4e0" },
-                    { icon: "📞", label: "+91 98765 43210", color: "#6366f1" },
+                    { icon: Mail, label: "support@GoVibe.com", color: "#00d4e0" },
+                    { icon: Phone, label: "+91 98765 43210", color: "#6366f1" },
                   ].map((c, i) => (
                     <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, padding: "9px 16px", borderRadius: 99, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.07)", fontSize: 12, color: "rgba(255,255,255,0.5)", cursor: "pointer", transition: "all .2s" }}
                       onMouseEnter={e => { e.currentTarget.style.borderColor = c.color + "44"; e.currentTarget.style.color = "#fff"; }}
@@ -962,9 +962,9 @@ export default function Contact() {
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 9 }}>
                   {[
                     { platform: "Twitter", handle: "@GoVibe_ai", emoji: "𝕏", color: "#00d4e0" },
-                    { platform: "Instagram", handle: "@GoVibe", emoji: <Instagram size={14} color="#ec4899" />, color: "#ec4899" },
-                    { platform: "LinkedIn", handle: "GoVibe", emoji: <Linkedin size={18} />, color: "#6366f1" },
-                    { platform: "YouTube", handle: "GoVibe AI", emoji: <Youtube size={18} />, color: "#f59e0b" },
+                    { platform: "Instagram", handle: "@GoVibe", emoji: <Camera size={14} color="#ec4899" />, color: "#ec4899" },
+                    { platform: "LinkedIn", handle: "GoVibe", emoji: <Briefcase size={18} />, color: "#6366f1" },
+                    { platform: "YouTube", handle: "GoVibe AI", emoji: <Play size={18} />, color: "#f59e0b" },
                   ].map((s, i) => (
                     <div key={i} style={{ padding: "12px", borderRadius: 14, background: "rgba(255,255,255,0.025)", border: `1px solid rgba(255,255,255,0.06)`, cursor: "pointer", transition: "all .2s", textAlign: "center" }}
                       onMouseEnter={e => { e.currentTarget.style.borderColor = s.color + "44"; e.currentTarget.style.transform = "translateY(-3px)"; e.currentTarget.style.background = `${s.color}0a`; }}
